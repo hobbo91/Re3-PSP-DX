@@ -2,9 +2,9 @@
 
 **GTA III for the PSP.**
 
-Highly optimised port of the re3 game code with its own PSP renderer, and a graphical converter that turns your original PC copy of the game into PSP data. **No game files or assets are included**.
+A highly optimised port of the re3 game code with its own PSP renderer, and a graphical converter that turns your original PC copy of the game into PSP data. **No game files or assets are included.**
 
-If you've tried other ports of this game on the original PSP and wasn't too impressed, I'd recommend giving this one a try :) 
+If you've tried other ports of this game on the original PSP and weren't too impressed, I'd recommend giving this one a try :)
 
 [Download the latest release](../../releases/latest)
 
@@ -13,49 +13,60 @@ If you've tried other ports of this game on the original PSP and wasn't too impr
 ## What it does
 
 * **Runs on every PSP**: 1000, 2000, 3000 and Go/Street
-* Insane levels of optimisation mean the game will easily run at 30fps, even higher on overclocked hardware (including PSP-1000). You can increase the frame limiter in Graphics Settings.  
+* Insane levels of optimisation mean the game will easily run at 30fps most of the time, even higher on overclocked hardware (including the PSP-1000). You can raise the frame limiter in Graphics Settings.
 * Targets PS2 levels of draw distance, detail and world density, with the PS2 version's trails and car reflections
-* **Graphics presets** for PSP-2000+ and PSP-1000 (or set your own). Note: For PSP-2000/3000/Go/Street be sure to **enable "Use Extra Memory" if using ARK** as the game utilises the full 64MB RAM and enables the 4MB EDRAM.   
-* Easy to use convertor tool supports both folder and ISO format - also flexible on which release of the original game you have (e.g. installed game / 2 disk / ISO.etc).
-* **Stories-style** control layouts, plus an optional Stories or PS2 HUD and scaling: Change this in Display Settings
-* GTA 6 style **GPS** to route to your waypoint, the next mission or just spawn there from the **Cheats menu**
+* **Graphics presets** for PSP-2000+ and PSP-1000 (or set your own). Note: on a PSP-2000/3000/Go/Street, be sure to **enable "Use Extra Memory" if using ARK**, as the game uses the full 64MB of RAM and enables the 4MB of EDRAM.
+* An easy-to-use converter tool that supports both folder and ISO formats, and is flexible about which release of the original game you have (e.g. the installed game, the 2-disc set or a single DVD ISO)
+* **Stories-style** control layouts, plus an optional Stories or PS2 HUD and HUD scaling: change these in Display Settings
+* GTA 6-style **GPS** to route to your waypoint or the next mission, or just spawn there from the **Cheats menu**
 * **Comprehensive cheats menu**, with every PC cheat, teleporting and more
-* Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu. 
-* MP3s in `MUSIC/` play as a **radio station**, as per the PC/Xbox releases
-* Built in frame rate counter, enable it in Display Settings
+* Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu.
+* MP3s in `MUSIC/` play as a **radio station**, as in the PC/Xbox releases
+* Built-in frame rate counter: enable it in Display Settings
 * Plays from a **memory stick folder or an ISO**
 
 ## Install
 
-You need a PSP with custom firmware, [Faster Ark](https://github.com/PSP-Arkfive/FasterARK/) recommended, and a PC copy of GTA III: the installed game, the CDs, or images of them.
+You need a PSP with custom firmware ([FasterARK](https://github.com/PSP-Arkfive/FasterARK/) recommended) and a PC copy of GTA III: the installed game, the CDs or DVD, or images of them. The converter tool is pretty flexible.
 
-1. Download the converter app for Mac or Windows from the release.
+1. Download the Re3-PSP-DX converter tool for Mac or Windows from the release.
 2. Open it and point it at your copy of the game.
-3. Pick your memory stick, or save as ISO format. The app downloads the latest game from Github and writes everything.
+3. The app downloads the latest game from this GitHub repo.
+4. Save it as an ISO image, or as a folder you can copy to `PSP/GAME`.
 
-On a PSP-2000 or later, turn on **extended memory** in ARK's settings, or the game runs in its PSP-1000 profile mode.
+On a PSP-2000 or later, turn on **extended memory** in ARK's settings (auto is fine), otherwise the game runs in its PSP-1000 profile. You can see the running profile in Graphics Settings.
+
+**Note:** for the best results, an overclock is recommended. You will also need a high-quality memory stick, like a modern SanDisk microSD card with an adapter. Use the [Overclock Stress Test](https://github.com/PSP-Arkfive/FasterARK) tool that ships with ARK-5 to find a stable clock speed.
 
 ## Controls
 
-As in the PSP Stories games. Options > Controls has a second layout, you can also switch movement to the d-pad / set the analog dead zone.
+As in the PSP Stories games. Options > Controls has a second layout; you can also switch movement to the d-pad or set the analog dead zone.
 
 | Buttons | Does |
 |---|---|
 | **L + R** while it boots | Main menu instead of your latest save |
-| **L + R + Select** | in-game Cheats menu |
+| **L + R + Select** | In-game Cheats menu |
 | Hold **L + R + Start** | (Debug) Frame rate overlay (press again for more debug output) |
 
-## Thanks for playing! 
+## PSP-1000
 
-I've put a **significant** amount of time into this project, and hope to make "the impossible port" something you would actually want to play and not just feel like a tech demo. All I ask for in return is tell your friends / share it online :) 
+This took *a lot* of work to get running on the PSP-1000. Whilst you could argue the original PS2 only had 32MB of memory, it also had an extra 4MB of dedicated VRAM and a **much, much** faster bus. Most of the bottleneck in getting a game like this running on the PSP is the CPU and memory contention, which is probably why the original LCS/VCS games on the PSP used a different engine.
 
-If you **really** liked it, and want to support more work like this, then you can [Buy me a coffee](https://buymeacoffee.com/hobbo91).
+My intention wasn't just to prove it works, but to make it something you might actually want to play. With that being said, there are sacrifices to the level of detail and world density (the number of cars and pedestrians) on the PSP-1000.
 
-## Did you use AI to make this? 
+The recommended way to run this port is on an overclocked PSP-2000/3000 with a good-quality, fast memory stick.
 
-It's a given that almost any software, let alone that made for the PSP in 2026 has been assisted by the use of AI tooling in one form or another. In this case, I used Claude Opus 5.5 to assist. 
+## Thanks for playing!
 
-With that being said, this isn't just prompt driven vibe-coded AI slop. Part of my IRL job involves C/Rust/Go/Python programming, without the use of AI tooling a port such as this one on a console released more than 20 years ago would probably never exist.  
+I've put a **huge** amount of time and effort into this project, and hope to make "the impossible port" something you would actually want to play, not just a tech demo. All I ask in return is that you tell your friends or share it online :)
+
+If you **really** liked it and want to support more work like this, you can [buy me a coffee](https://buymeacoffee.com/hobbo91).
+
+## Did you use AI to make this?
+
+It's a given that almost any software, let alone software made for the PSP in 2026, has been assisted by AI tooling in one form or another. In this case, I used Claude Opus 5.5 to assist.
+
+With that being said, this isn't just prompt-driven, vibe-coded AI slop. Part of my IRL job involves C/Rust/Go/Python programming. Without AI tooling, a port like this one, on a console released more than 20 years ago, would probably never exist.
 
 ## Credits
 
