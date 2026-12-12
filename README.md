@@ -40,7 +40,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 
 You need a PSP with custom firmware ([FasterARK](https://github.com/PSP-Arkfive/FasterARK/) recommended) and a PC copy of GTA III: the installed game, the CDs or DVD, or images of them. The converter tool is pretty flexible.
 
-1. Download the Re3-PSP-DX converter tool for Mac or Windows from the release.
+1. Download the Re3-PSP-DX converter tool for Mac or Windows from the release. The app is unsigned, you will need to `Open Anyway` in Windows or [allow in macOS](https://support.apple.com/en-us/102445).
 2. Open it and point it at your copy of the game.
 3. The app downloads the latest game from this GitHub repo.
 4. Save it as an ISO image, or as a folder you can copy to `PSP/GAME`.
