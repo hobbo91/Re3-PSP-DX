@@ -6,8 +6,6 @@ A highly optimised port of the re3 game code with its own PSP renderer, and a gr
 
 If you've tried other ports of this game on the original PSP and weren't too impressed, I'd recommend giving this one a try :)
 
-[Download the latest release](../../releases/latest)
-
 <table>
   <tr>
     <td><img src="screens/pic_0001.png" width="100%" alt="Driving"></td>
@@ -18,6 +16,8 @@ If you've tried other ports of this game on the original PSP and weren't too imp
     <td><img src="screens/pic_0012.png" width="100%" alt="On foot"></td>
   </tr>
 </table>
+
+[Download the latest release](../../releases/latest)
 
 ---
 
