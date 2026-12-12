@@ -8,6 +8,17 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 
 [Download the latest release](../../releases/latest)
 
+<table>
+  <tr>
+    <td><img src="screens/pic_0001.png" width="100%" alt="Driving"></td>
+    <td><img src="screens/pic_0008.png" width="100%" alt="Cheats menu"></td>
+  </tr>
+  <tr>
+    <td><img src="screens/pic_0009.png" width="100%" alt="Graphics setup"></td>
+    <td><img src="screens/pic_0012.png" width="100%" alt="On foot"></td>
+  </tr>
+</table>
+
 ---
 
 ## What it does
