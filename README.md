@@ -28,9 +28,10 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * Targets PS2 levels of draw distance, detail and world density, with the PS2 version's trails and car reflections
 * **Graphics presets** for PSP-2000+ and PSP-1000 (or set your own). Note: on a PSP-2000/3000/Go/Street, be sure to **enable "Use Extra Memory" if using ARK**, as the game uses the full 64MB of RAM and enables the 4MB of EDRAM.
 * An easy-to-use converter tool that supports both folder and ISO formats, and is flexible about which release of the original game you have (e.g. the installed game, the 2-disc set or a single DVD ISO)
+* **Stories atmosphere**: Liberty City Stories' colours, lighting and glow (Options > Graphics > Atmosphere Preset), and Stories **snow** in the cheats menu's Weather
 * **Stories-style** control layouts, plus an optional Stories or PS2 HUD and HUD scaling: change these in Display Settings
 * GTA 6-style **GPS** to route to your waypoint or the next mission, or just spawn there from the **Cheats menu**
-* **Comprehensive cheats menu**, with every PC cheat, teleporting and more
+* **Comprehensive cheats menu**, with every PC cheat, teleporting, Claude's outfits, weather and more
 * Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu.
 * MP3s in `MUSIC/` play as a **radio station**, as in the PC/Xbox releases
 * Built-in frame rate counter: enable it in Display Settings
@@ -40,7 +41,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 
 You need a PSP with custom firmware ([FasterARK](https://github.com/PSP-Arkfive/FasterARK/) recommended) and a PC copy of GTA III: the installed game, the CDs or DVD, or images of them. The converter tool is pretty flexible.
 
-1. Download the Re3-PSP-DX converter tool for Mac or Windows from the release. The app is unsigned, you will need to `Open Anyway` in Windows or [allow in macOS](https://support.apple.com/en-us/102445).
+1. Download the Re3-PSP-DX converter tool for Mac, Windows or Linux from the release. The app is unsigned, you will need to `Open Anyway` in Windows or [allow in macOS](https://support.apple.com/en-us/102445). On Linux, make the AppImage executable (`chmod +x`).
 2. Open it and point it at your copy of the game.
 3. The app downloads the latest game from this GitHub repo.
 4. Save it as an ISO image, or as a folder you can copy to `PSP/GAME`.
@@ -85,8 +86,11 @@ With that being said, this isn't just prompt-driven, vibe-coded AI slop. Part of
 * The re3 team for the game code and its `gamefiles`
 * gennariarmando for the pause map, [menu-map](https://github.com/gennariarmando/menu-map), whose code comes with re3
 * firedihm for the [Liberty City Stories HUD](https://libertycity.net/files/gta-3/176931-liberty-city-stories-hud.html), whose textures and radar tiles make the Stories HUD and the pause map
+* Antonioupa23 for the [GTA 3 LCS Timecyc](https://www.gtainside.com/gta3/mods/modifications/222258-gta-3-lcs-timecyc), the Stories atmosphere
+* Erorcun for [Snowfall like in Liberty City Stories](https://libertycity.net/files/gta-3/228858-snowfall-like-in-liberty-city-stories.html), the model for the snow
 * Deemitrt for the [Classic Hud PS2 Remaster](https://libertycity.net/files/gta-3/213375-classic-hud-ps2-remaster.html), whose icons and blips make the PS2 HUD
 * aap for [librw](https://github.com/aap/librw) (MIT)
+* aap for [skygfx](https://github.com/aap/skygfx_vc), whose Stories lighting and glow these follow
 * Arseny Kapoulkine for [meshoptimizer](https://github.com/zeux/meshoptimizer) (MIT)
 * The [pspdev](https://github.com/pspdev) project for the toolchain and SDK
 * The FFmpeg and LAME developers, whose encoders the converter uses for the movies and music
