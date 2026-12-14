@@ -28,10 +28,12 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * Targets PS2 levels of draw distance, detail and world density, with the PS2 version's trails and car reflections
 * **Graphics presets** for PSP-2000+ and PSP-1000 (or set your own). Note: on a PSP-2000/3000/Go/Street, be sure to **enable "Use Extra Memory" if using ARK**, as the game uses the full 64MB of RAM and enables the 4MB of EDRAM.
 * An easy-to-use converter tool that supports both folder and ISO formats, and is flexible about which release of the original game you have (e.g. the installed game, the 2-disc set or a single DVD ISO)
-* **Stories atmosphere**: Liberty City Stories' colours, lighting and glow (Options > Graphics > Atmosphere Preset), and Stories **snow** in the cheats menu's Weather
+* **Stories atmosphere**: Liberty City Stories' colours, lighting and glow (Options > Graphics > Atmosphere Preset), and Stories **snow** in the cheats menu's Weather, or now and then in the weather's own cycle (Display > Weather Profile)
 * **Stories-style** control layouts, plus an optional Stories or PS2 HUD and HUD scaling: change these in Display Settings
 * GTA 6-style **GPS** to route to your waypoint or the next mission, or just spawn there from the **Cheats menu**
 * **Comprehensive cheats menu**, with every PC cheat, teleporting, Claude's outfits, weather and more
+* **Save anywhere** from the pause menu's Game page, and **Auto Save** after each mission. Saves load on the PC too
+* **Player skins**: copy PC skins (BMP files) into the game folder's `skins` folder and pick one in Options > Player Setup
 * Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu.
 * MP3s in `MUSIC/` play as a **radio station**, as in the PC/Xbox releases
 * Built-in frame rate counter: enable it in Display Settings
