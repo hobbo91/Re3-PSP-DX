@@ -27,15 +27,21 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * Insane levels of optimisation mean the game will easily run at 30fps most of the time, even higher on overclocked hardware (including the PSP-1000). You can raise the frame limiter in Graphics Settings.
 * Targets PS2 levels of draw distance, detail and world density, with the PS2 version's trails and car reflections
 * **Graphics presets** for PSP-2000+ and PSP-1000 (or set your own). Note: on a PSP-2000/3000/Go/Street, be sure to **enable "Use Extra Memory" if using ARK**, as the game uses the full 64MB of RAM and enables the 4MB of EDRAM.
+* **Car reflections** with a strength from Off to High, and a **PS2 alpha test** that draws fences and leaves as the PS2 does
 * An easy-to-use converter tool that supports both folder and ISO formats, and is flexible about which release of the original game you have (e.g. the installed game, the 2-disc set or a single DVD ISO)
-* **Stories atmosphere**: Liberty City Stories' colours, lighting and glow (Options > Graphics > Atmosphere Preset), and Stories **snow** in the cheats menu's Weather, or now and then in the weather's own cycle (Display > Weather Profile)
+* **Stories atmosphere**: Liberty City Stories' colours, lighting and glow (Options > Graphics > Atmosphere Preset)
+* **Weather Profile** (Display Settings): Normal weather; Normal with Snow, where LCS-style snow now and then drifts in out of cloudy skies; or a whole **Winter** of snow, fog and the odd snow storm. Missions keep their own weather
 * **Stories-style** control layouts, plus an optional Stories or PS2 HUD and HUD scaling: change these in Display Settings
 * GTA 6-style **GPS** to route to your waypoint or the next mission, or just spawn there from the **Cheats menu**
 * **Comprehensive cheats menu**, with every PC cheat, teleporting, Claude's outfits, weather and more
-* **Save anywhere** from the pause menu's Game page, and **Auto Save** after each mission. Saves load on the PC too
+* **Save anywhere** from the pause menu's new Game page, and optional **Auto Save** (off by default) to a slot of its own after every mission passed, so it never overwrites your saves. You load back in at the safehouse you last saved at. **PC saves still work**: copy yours across and carry on, or take a PSP save back to the PC
 * **Player skins**: copy PC skins (BMP files) into the game folder's `skins` folder and pick one in Options > Player Setup
 * Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu.
 * MP3s in `MUSIC/` play as a **radio station**, as in the PC/Xbox releases
+* The settings pages, Stats and Briefs have text **as sharp as the pause menu's**
+* **Your language**: the port's own menus and messages are in French, German, Italian, Spanish, Polish and Russian as well as English
+* New **Sensitivity** slider beside the dead zone, for gentle aiming or a quicker stick
+* Frame limiter at 20, 30, 40 or 50 fps, or off
 * Built-in frame rate counter: enable it in Display Settings
 * Plays from a **memory stick folder or an ISO**
 
@@ -55,7 +61,7 @@ On a PSP-2000 or later, turn on **extended memory** in ARK's settings (auto is f
 
 ## Controls
 
-As in the PSP Stories games. Options > Controls has a second layout; you can also switch movement to the d-pad or set the analog dead zone.
+As in the PSP Stories games. Options > Controls has a second layout; you can also switch movement to the d-pad and set the analog dead zone and sensitivity.
 
 | Buttons | Does |
 |---|---|
@@ -67,7 +73,7 @@ As in the PSP Stories games. Options > Controls has a second layout; you can als
 
 This took *a lot* of work to get running on the PSP-1000. Whilst you could argue the original PS2 only had 32MB of memory, it also had an extra 4MB of dedicated VRAM and a **much, much** faster bus. Most of the bottleneck in getting a game like this running on the PSP is the CPU and memory contention, which is probably why the original LCS/VCS games on the PSP used a different engine.
 
-My intention wasn't just to prove it works, but to make it something you might actually want to play. With that being said, there are sacrifices to the level of detail and world density (the number of cars and pedestrians) on the PSP-1000.
+My intention wasn't just to prove it works, but to make it something you might actually want to play.
 
 The recommended way to run this port is on an overclocked PSP-2000/3000 with a good-quality, fast memory stick.
 
