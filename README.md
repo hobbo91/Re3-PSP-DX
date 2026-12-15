@@ -34,7 +34,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * **Stories-style** control layouts, plus an optional Stories or PS2 HUD and HUD scaling: change these in Display Settings
 * GTA 6-style **GPS** to route to your waypoint or the next mission, or just spawn there from the **Cheats menu**
 * **Comprehensive cheats menu**, with every PC cheat, teleporting, Claude's outfits, weather and more
-* **Save anywhere** from the pause menu's new Game page, and optional **Auto Save** to a slot of its own after every mission passed, so it never overwrites your saves. You load back in at the safehouse you last saved at. **PC saves still work**: copy yours across and carry on, or take a PSP save back to the PC
+* **Save anywhere** from the pause menu's new Game page, and **Auto Save** (on by default) to a slot of its own after every mission passed, so it never overwrites your saves. You load back in at the safehouse you last saved at. **PC saves still work**: copy yours across and carry on, or take a PSP save back to the PC
 * **Player skins**: copy PC skins (BMP files) into the game folder's `skins` folder and pick one in Options > Player Setup
 * Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu.
 * MP3s in `MUSIC/` play as a **radio station**, as in the PC/Xbox releases
