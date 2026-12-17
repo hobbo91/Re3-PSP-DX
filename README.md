@@ -25,6 +25,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 
 * **Runs on every PSP**: 1000, 2000, 3000 and Go/Street
 * Insane levels of optimisation mean the game will easily run at 30fps most of the time, even higher on overclocked hardware (including the PSP-1000). You can raise the frame limiter in Graphics Settings.
+* **1.1 is faster again**: the game misses the PSP's processor cache 12 to 19% less often for its code and 13 to 18% less for its data than 1.0.0, with about 250 KB more free memory on a PSP-1000
 * Targets PS2 levels of draw distance, detail and world density, with the PS2 version's trails and car reflections
 * **Graphics presets** for PSP-2000+ and PSP-1000 (or set your own). Note: on a PSP-2000/3000/Go/Street, be sure to **enable "Use Extra Memory" if using ARK**, as the game uses the full 64MB of RAM and enables the 4MB of EDRAM.
 * **Car reflections** with a strength from Off to High, and a **PS2 alpha test** that draws fences and leaves as the PS2 does
@@ -32,15 +33,16 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * **Stories atmosphere**: Liberty City Stories' colours, lighting and glow (Options > Graphics > Atmosphere Preset)
 * **Weather Profile** (Display Settings): Normal weather; Normal with Snow, where LCS-style snow now and then drifts in out of cloudy skies; or a whole **Winter** of snow, fog and the odd snow storm. Missions keep their own weather
 * **Stories-style** control layouts, plus an optional Stories or PS2 HUD and HUD scaling: change these in Display Settings
+* **Stories-style free camera** on foot: L + stick swings the camera round Claude, with **fine aim** in scopes, and an optional **free camera in cars** (Options > Controls)
 * GTA 6-style **GPS** to route to your waypoint or the next mission, or just spawn there from the **Cheats menu**
-* **Comprehensive cheats menu**, with every PC cheat, teleporting, Claude's outfits, weather and more
+* **Comprehensive cheats menu**, with every PC cheat, teleporting, Claude's outfits, weather and more, opened with L + R + Select, or L + R + Start if you pick it in Options > Controls
 * **Save anywhere** from the pause menu's new Game page, and **Auto Save** (on by default) to a slot of its own after every mission passed, so it never overwrites your saves. You load back in at the safehouse you last saved at. **PC saves still work**: copy yours across and carry on, or take a PSP save back to the PC
 * **Player skins**: copy PC skins (BMP files) into the game folder's `skins` folder and pick one in Options > Player Setup
 * Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu.
 * MP3s in `MUSIC/` play as a **radio station**, as in the PC/Xbox releases
-* The settings pages, Stats and Briefs have text **as sharp as the pause menu's**
+* The settings pages, Stats and Briefs have text **as sharp as the pause menu's**, and a **pin-sharp HUD** and radar in all three HUD styles
 * **Your language**: the port's own menus and messages are in French, German, Italian, Spanish, Polish and Russian as well as English
-* New **Sensitivity** slider beside the dead zone, for gentle aiming or a quicker stick
+* **Analogue sensitivity** sets how fast the cameras and aiming turn, beside the dead zone, for gentle aiming or a quicker stick
 * Frame limiter at 20, 30, 40 or 50 fps, or off
 * Built-in frame rate counter: enable it in Display Settings
 * Plays from a **memory stick folder or an ISO**
