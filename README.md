@@ -26,6 +26,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * **Runs on every PSP**: 1000, 2000, 3000 and Go/Street
 * Insane levels of optimisation mean the game will easily run at 30fps most of the time, even higher on overclocked hardware (including the PSP-1000). You can raise the frame limiter in Graphics Settings.
 * **1.1 is faster again**: the game misses the PSP's processor cache 12 to 19% less often for its code and 13 to 18% less for its data than 1.0.0, with about 250 KB more free memory on a PSP-1000
+* **1.2 starts faster**: about 25% less loading work before you're in the game
 * Targets PS2 levels of draw distance, detail and world density, with the PS2 version's trails and car reflections
 * **Graphics presets** for PSP-2000+ and PSP-1000 (or set your own). Note: on a PSP-2000/3000/Go/Street, be sure to **enable "Use Extra Memory" if using ARK**, as the game uses the full 64MB of RAM and enables the 4MB of EDRAM.
 * **Car reflections** with a strength from Off to High, and a **PS2 alpha test** that draws fences and leaves as the PS2 does
@@ -34,6 +35,9 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * **Weather Profile** (Display Settings): Normal weather; Normal with Snow, where LCS-style snow now and then drifts in out of cloudy skies; or a whole **Winter** of snow, fog and the odd snow storm. Missions keep their own weather
 * **Stories-style** control layouts, plus an optional Stories or PS2 HUD and HUD scaling: change these in Display Settings
 * **Stories-style free camera** on foot: L + stick swings the camera round Claude, with **fine aim** in scopes, and an optional **free camera in cars** (Options > Controls)
+* **Camera Control** (Display Settings): **Height** and **Distance** for the camera on foot and in vehicles
+* **Show wanted level** (Display Settings): always, or only once the police are after you
+* **Pause map** shows the name of the place under the crosshair, with a legend on Triangle
 * GTA 6-style **GPS** to route to your waypoint or the next mission, or just spawn there from the **Cheats menu**
 * **Comprehensive cheats menu**, with every PC cheat, teleporting, Claude's outfits, weather and more, opened with L + R + Select, or L + R + Start if you pick it in Options > Controls
 * **Save anywhere** from the pause menu's new Game page, and **Auto Save** (on by default) to a slot of its own after every mission passed, so it never overwrites your saves. You load back in at the safehouse you last saved at. **PC saves still work**: copy yours across and carry on, or take a PSP save back to the PC
@@ -101,7 +105,7 @@ With that being said, this isn't just prompt-driven, vibe-coded AI slop. Part of
 * aap for [skygfx](https://github.com/aap/skygfx_vc), whose Stories lighting and glow these follow
 * Arseny Kapoulkine for [meshoptimizer](https://github.com/zeux/meshoptimizer) (MIT)
 * The [pspdev](https://github.com/pspdev) project for the toolchain and SDK
-* The FFmpeg and LAME developers, whose encoders the converter uses for the movies and music
+* The LAME developers, whose encoder the converter uses for the music
 
 The licences that come with the code are in [LICENSES.md](LICENSES.md).
 
@@ -111,6 +115,6 @@ Not affiliated with Rockstar Games or Take-Two Interactive.
 
 Not public for now. It's still a work in progress and changing a lot, and given Rockstar's history with re3 and reVC I'm keeping this deliberately low-key. I may open it up later.
 
-It's built on the re3 game code and librw, both credited above, and librw's licence comes with every release in `LICENSES.txt`. The FFmpeg and LAME source the converter tool uses is attached to each release too.
+It's built on the re3 game code and librw, both credited above, and librw's licence comes with every release in `LICENSES.txt`. The LAME source the converter tool uses is attached to each release too.
 
-Found a bug? Open an [issue](../../issues). If you can, hold **L + R + Start** for 2 seconds to turn on the overlay (that starts the log), make the problem happen again, then attach `re3.log` from `PSP/SAVEDATA/Re3-PSP-DX` on your memory stick. If the game froze, attach `hang.txt` from the same folder too.
+Found a bug? Open an [issue](../../issues). If you can, hold **L + R + Start** for 2 seconds, twice, to turn on the debug view (the second hold starts the log), make the problem happen again, then attach `re3.log` from `PSP/SAVEDATA/Re3-PSP-DX` on your memory stick. If the game froze, attach `hang.txt` from the same folder too.
