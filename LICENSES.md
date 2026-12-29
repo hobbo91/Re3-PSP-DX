@@ -29,4 +29,4 @@ SOFTWARE.
 
 ## The converter app
 
-The converter app carries its own `THIRD-PARTY-NOTICES.txt`, with the licences of everything built into it. It runs FFmpeg, under the LGPL; the FFmpeg source it was built from is attached to each release.
+The converter app carries its own `THIRD-PARTY-NOTICES.txt`, with the licences of everything built into it. It makes the radio's MP3s with LAME, under the LGPL; the source it was built from is in this repository: [licences/lame-3.100.tar.gz](https://github.com/hobbo91/Re3-PSP-DX/blob/main/licences/lame-3.100.tar.gz).
