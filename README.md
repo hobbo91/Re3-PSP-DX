@@ -34,12 +34,13 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * **Stories atmosphere**: Liberty City Stories' colours, lighting and glow (Options > Graphics > Atmosphere Preset)
 * **Weather Profile** (Display Settings): Normal weather; Normal with Snow, where LCS-style snow now and then drifts in out of cloudy skies; or a whole **Winter** of snow, fog and the odd snow storm. Missions keep their own weather
 * **Stories-style** control layouts, plus an optional Stories or PS2 HUD and HUD scaling: change these in Display Settings
-* **Stories-style free camera** on foot: L + stick swings the camera round Claude, with **fine aim** in scopes, and an optional **free camera in cars** (Options > Controls)
+* **Stories-style free camera** on foot: L + stick swings the camera round Claude, with **fine aim** in scopes, and an optional **free camera in cars** (Options > Controls). Pick **Linear camera** there for one that turns and stops with the stick at once, more like a mouse
 * **Camera Control** (Display Settings): **Height** and **Distance** for the camera on foot and in vehicles
 * **Show wanted level** (Display Settings): always, or only once the police are after you
 * **Pause map** shows the name of the place under the crosshair, with a legend on Triangle
 * GTA 6-style **GPS** to route to your waypoint or the next mission, or just spawn there from the **Cheats menu**
-* **Comprehensive cheats menu**, with every PC cheat, teleporting, Claude's outfits, weather and more, opened with L + R + Select, or L + R + Start if you pick it in Options > Controls
+* **Comprehensive cheats menu**, in nine sections that L and R skip between, with every PC cheat, teleporting, Claude's outfits, weather and more, opened with L + R + Select, or L + R + Start if you pick it in Options > Controls
+* **More than 40 new cheats**: bullets that explode, a horn that fires a cannon, crazy traffic, big heads, upside-down gravity, a black hole, meteor showers and **Chaos mode**, which picks something new for you as often as every 15 seconds, beside **Super speed**, **Moon jump**, **Super punch** and **Indestructible vehicle**
 * **Save anywhere** from the pause menu's new Game page, and **Auto Save** (on by default) to a slot of its own after every mission passed, so it never overwrites your saves. You load back in at the safehouse you last saved at. **PC saves still work**: copy yours across and carry on, or take a PSP save back to the PC
 * **Player skins**: copy PC skins (BMP files) into the game folder's `skins` folder and pick one in Options > Player Setup
 * Boots straight into your **latest save**; saves show in the XMB's Saved Data. Hold L+R for a second on boot to go to the Main Menu.
@@ -47,7 +48,7 @@ If you've tried other ports of this game on the original PSP and weren't too imp
 * The settings pages, Stats and Briefs have text **as sharp as the pause menu's**, and a **pin-sharp HUD** and radar in all three HUD styles
 * **Your language**: the port's own menus and messages are in French, German, Italian, Spanish, Polish and Russian as well as English
 * **Analogue sensitivity** sets how fast the cameras and aiming turn, beside the dead zone, for gentle aiming or a quicker stick
-* Frame limiter at 20, 30, 40 or 50 fps, or off
+* Frame limiter at 20, 25, 30, 40, 45 or 50 fps, or off
 * Built-in frame rate counter: enable it in Display Settings
 * Plays from a **memory stick folder or an ISO**
 
@@ -115,6 +116,6 @@ Not affiliated with Rockstar Games or Take-Two Interactive.
 
 Not public for now. It's still a work in progress and changing a lot, and given Rockstar's history with re3 and reVC I'm keeping this deliberately low-key. I may open it up later.
 
-It's built on the re3 game code and librw, both credited above, and librw's licence comes with every release in `LICENSES.txt`. The LAME source the converter tool uses is attached to each release too.
+It's built on the re3 game code and librw, both credited above, and librw's licence comes with every release in `LICENSES.txt`. The LAME source the converter tool uses is in [`licences`](licences).
 
-Found a bug? Open an [issue](../../issues). If you can, hold **L + R + Start** for 2 seconds, twice, to turn on the debug view (the second hold starts the log), make the problem happen again, then attach `re3.log` from `PSP/SAVEDATA/Re3-PSP-DX` on your memory stick. If the game froze, attach `hang.txt` from the same folder too.
+Found a bug? Open an [issue](../../issues). If you can, hold **L + R + Start** for 2 seconds, twice, to turn on the debug view (the second hold starts the log), make the problem happen again, then attach `re3.log` from `PSP/SAVEDATA/Re3-PSP-DX/logs` on your memory stick. If the game froze, attach `hang.txt` from the same folder too.
